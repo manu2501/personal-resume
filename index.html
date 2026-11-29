@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manoj Kumar Kothuru - Resume</title>
     <meta name="description"
-        content="Resume of Manoj Kumar Kothuru, Lead Product Engineer with expertise in software development, automation, and data visualization.">
+        content="Resume of Manoj Kumar Kothuru, Software Engineer III (Senior Associate) at JPMorganChase with expertise in Java, Python, Databricks, and full-stack platform engineering.">
     <meta name="keywords"
-        content="Manoj Kumar Kothuru, Lead Product Engineer, Resume, Software Development, Automation, Data Visualization, Power BI, Python, JavaScript">
+        content="Manoj Kumar Kothuru, Software Engineer III, Senior Associate, JPMorganChase, Resume, Java, Python, Databricks, PySpark, Data Engineering, FastAPI, React">
     <meta name="author" content="Manoj Kumar Kothuru">
     <meta property="og:title" content="Manoj Kumar Kothuru - Resume">
     <meta property="og:description"
-        content="Resume of Manoj Kumar Kothuru, Lead Product Engineer with expertise in software development, automation, and data visualization.">
+        content="Resume of Manoj Kumar Kothuru, Software Engineer III (Senior Associate) at JPMorganChase with expertise in Java, Python, Databricks, and full-stack platform engineering.">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
 
     <!-- Fonts -->
@@ -84,6 +84,15 @@
             height: 40px;
             border: 2px solid black;
             transition: width 0.2s, height 0.2s, background-color 0.2s;
+        }
+
+        /* Only show the custom cursor on devices with a real mouse */
+        @media (hover: none), (pointer: coarse) {
+
+            .cursor-dot,
+            .cursor-outline {
+                display: none;
+            }
         }
 
         body:hover .cursor-outline.hovered {
@@ -172,7 +181,6 @@
             padding: 0.4rem 0.8rem;
             font-weight: 700;
             transition: all 0.2s;
-            cursor: none;
             box-shadow: 3px 3px 0px 0px #000;
         }
 
@@ -489,6 +497,22 @@
             }
         }
 
+        @media (prefers-reduced-motion: reduce) {
+
+            .floating-shape,
+            .animate-pulse-neo,
+            .glitch-text::before,
+            .glitch-text::after {
+                animation: none !important;
+            }
+
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+        }
+
         /* Print Optimizations */
         @media print {
 
@@ -553,11 +577,12 @@
                 class="absolute -top-10 -right-6 w-48 h-48 bg-neo-yellow rounded-full border-4 border-black opacity-60">
             </div>
             <div class="flex flex-col gap-4 relative z-10">
-                <span class="accent-pill bg-white shadow-sm">Lead Product Engineer · 7+ yrs</span>
+                <span class="accent-pill bg-white shadow-sm">Software Engineer III · JPMorganChase · 8+ yrs</span>
                 <h1 class="text-4xl md:text-6xl font-bold tracking-tight leading-tight glitch-text"
-                    data-text="Manoj Kumar">Manoj Kumar Kothuru</h1>
+                    data-text="Manoj Kumar Kothuru">Manoj Kumar Kothuru</h1>
                 <p class="text-lg md:text-xl max-w-2xl font-medium text-gray-700 leading-relaxed">
-                    Building resilient platforms, real-time analytics, and delightful developer experiences.
+                    Building resilient Java &amp; Python services, large-scale data pipelines, and real-time
+                    analytics platforms.
                     <!-- Neo-brutalist aesthetics meet precision engineering to ship bold, reliable software. -->
                 </p>
 
@@ -576,10 +601,10 @@
             <div class="accent-hero-grid relative z-10">
                 <div class="neo-card accent-pane bg-white p-6 space-y-4 micro-tilt">
                     <p class="uppercase tracking-[0.3em] text-xs font-bold">Focus</p>
-                    <h3 class="text-2xl font-bold">Platform Engineering</h3>
+                    <h3 class="text-2xl font-bold">Platform &amp; Data Engineering</h3>
                     <p class="text-sm text-gray-700 leading-relaxed">
-                        Cloud-native architecture, high-availability APIs, and modern data infrastructure spanning
-                        FastAPI, Node.js, and Snowflake ecosystems.
+                        Java backend services, Databricks and PySpark data pipelines, and high-availability APIs
+                        built with Python, FastAPI, and modern cloud data platforms.
                     </p>
                 </div>
                 <!-- <div class="neo-card accent-pane bg-neo-blue/60 p-6 space-y-4 micro-tilt">
@@ -598,11 +623,11 @@
                 <div class="neo-card accent-pane bg-white p-6 space-y-4 micro-tilt">
                     <p class="uppercase tracking-[0.3em] text-xs font-bold">Connect</p>
                     <div class="flex flex-wrap gap-3">
-                        <a href="https://www.github.com/manu2501" target="_blank"
+                        <a href="https://github.com/manu2501" target="_blank" rel="noopener noreferrer"
                             class="accent-button bg-white hover:bg-gray-100 flex items-center gap-2 text-sm">
                             <i class="fab fa-github text-xl"></i> GitHub
                         </a>
-                        <a href="https://linkedin.com/in/manoj2rox" target="_blank"
+                        <a href="https://www.linkedin.com/in/manoj2rox/" target="_blank" rel="noopener noreferrer"
                             class="accent-button bg-neo-blue hover:bg-blue-300 flex items-center gap-2 text-sm">
                             <i class="fab fa-linkedin text-xl"></i> LinkedIn
                         </a>
@@ -625,10 +650,11 @@
                     <div class="accent-pill bg-neo-yellow">High performance · Design first · Leadership</div>
                 </div>
                 <p class="text-lg leading-relaxed text-gray-800">
-                    Senior Software Engineer specializing in resilient full-stack platforms, distributed systems, and
-                    API
-                    ecosystems. Led multi-disciplinary teams to architect microservices, automate delivery, and elevate
-                    developer experience with clean design and measurable impact.
+                    Software engineer with 8+ years of experience building resilient full-stack platforms, distributed
+                    systems, and data pipelines. Currently a Software Engineer III (Senior Associate) at JPMorganChase,
+                    working across Java services and Databricks-based data engineering in Python. Previously led a
+                    7-engineer squad at Harman to architect microservices, automate delivery, and improve developer
+                    experience.
                 </p>
             </section>
 
@@ -636,19 +662,58 @@
             <section class="space-y-8 relative border-l-4 border-black pl-8 ml-4">
                 <header class="flex flex-col gap-2">
                     <p class="neo-section-title">Experience</p>
-                    <p class="text-sm uppercase tracking-[0.3em] font-bold text-gray-600">Impact cards</p>
                 </header>
 
                 <article class="neo-card accent-pane p-8 space-y-6 bg-white relative">
                     <div
-                        class="absolute top-8 left-[calc(-2.75rem-2px)] w-6 h-6 bg-neo-green border-4 border-black rounded-full">
+                        class="absolute top-8 left-[calc(-2.75rem-2px)] w-6 h-6 bg-neo-pink border-4 border-black rounded-full">
+                    </div>
+                    <div class="flex flex-col gap-4 md:flex-row md:justify-between md:items-center">
+                        <div>
+                            <h3 class="text-2xl font-black">Software Engineer III · Senior Associate</h3>
+                            <p class="text-gray-600 font-semibold">JPMorganChase · Bengaluru, India</p>
+                        </div>
+                        <span class="accent-pill bg-neo-green font-mono text-xs">Feb 2026 – Present</span>
+                    </div>
+
+                    <div class="accent-card-grid">
+                        <div class="neo-card accent-layer bg-neo-pink/40 p-5 space-y-3">
+                            <h4 class="font-bold uppercase tracking-[0.2em] text-xs">Java Services</h4>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>Build and maintain Java backend services for internal platforms.</li>
+                                <li>Follow firm standards for testing, code review, and secure delivery.</li>
+                            </ul>
+                        </div>
+                        <div class="neo-card accent-layer bg-white p-5 space-y-3">
+                            <h4 class="font-bold uppercase tracking-[0.2em] text-xs">Data Engineering on Databricks</h4>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>Develop Databricks pipelines in Python &amp; PySpark to ingest and transform large datasets.</li>
+                                <li>Add data-quality checks and validation to keep downstream data reliable.</li>
+                            </ul>
+                        </div>
+                        <div class="neo-card accent-layer bg-white p-5 space-y-3">
+                            <h4 class="font-bold uppercase tracking-[0.2em] text-xs">Python &amp; Automation</h4>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>Write Python tooling to automate data workflows and operational tasks.</li>
+                                <li>Collaborate in agile squads across engineering, data, and product teams.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="neo-card accent-pane p-8 space-y-6 bg-white relative">
+                    <div
+                        class="absolute top-8 left-[calc(-2.75rem-2px)] w-6 h-6 bg-neo-blue border-4 border-black rounded-full">
                     </div>
                     <div class="flex flex-col gap-4 md:flex-row md:justify-between md:items-center">
                         <div>
                             <h3 class="text-2xl font-black">Lead Product Engineer</h3>
-                            <p class="text-gray-600 font-semibold">Harman International · Bengaluru, India</p>
+                            <p class="text-gray-600 font-semibold">Harman International → Wipro (DTS acquisition) ·
+                                Bengaluru, India</p>
+                            <p class="text-xs font-mono text-gray-600 mt-1">Senior Engineer (Nov 2021) → Senior Analyst
+                                (Nov 2023) → Lead Product Engineer (Apr 2024)</p>
                         </div>
-                        <span class="accent-pill bg-white font-mono text-xs">Nov 2021 – Present</span>
+                        <span class="accent-pill bg-white font-mono text-xs">Nov 2021 – Feb 2026</span>
                     </div>
 
                     <div class="accent-card-grid">
@@ -685,10 +750,10 @@
                     </div>
                     <div class="flex flex-col gap-4 md:flex-row md:justify-between md:items-center">
                         <div>
-                            <h3 class="text-2xl font-black">Software Engineer</h3>
-                            <p class="text-gray-600 font-semibold">Wipro Technologies · Chennai, India</p>
+                            <h3 class="text-2xl font-black">Application Developer</h3>
+                            <p class="text-gray-600 font-semibold">Wipro · Chennai &amp; Bengaluru, India</p>
                         </div>
-                        <span class="accent-pill bg-white font-mono text-xs">Aug 2018 – Nov 2021</span>
+                        <span class="accent-pill bg-white font-mono text-xs">Aug 2018 – Oct 2021</span>
                     </div>
 
                     <div class="accent-card-grid">
@@ -719,7 +784,7 @@
                     <p class="neo-section-title">Education</p>
                     <h3 class="text-2xl font-black">Bachelor of Technology</h3>
                     <p class="font-mono text-sm">Computer Science & Engineering</p>
-                    <p class="font-semibold">JNTUA, Anantapuram</p>
+                    <p class="font-semibold">Siddhartha Institute of Science and Technology (JNTUA)</p>
                     <p class="text-sm font-bold">2014 – 2018</p>
                 </div>
 
@@ -729,17 +794,22 @@
                         <div>
                             <h4 class="font-black uppercase tracking-[0.2em] text-xs mb-3">Languages</h4>
                             <div class="flex flex-wrap gap-2">
+                                <span class="neo-badge">Java</span>
                                 <span class="neo-badge">Python</span>
+                                <span class="neo-badge">SQL</span>
                                 <span class="neo-badge">JavaScript</span>
                                 <span class="neo-badge">TypeScript</span>
+                                <span class="neo-badge">Go</span>
+                                <span class="neo-badge">Shell</span>
                                 <span class="neo-badge">PowerShell</span>
                             </div>
                         </div>
                         <div>
                             <h4 class="font-black uppercase tracking-[0.2em] text-xs mb-3">Frameworks</h4>
                             <div class="flex flex-wrap gap-2">
+                                <span class="neo-badge">PySpark</span>
                                 <span class="neo-badge">FastAPI</span>
-                                <span class="neo-badge">Django</span>
+                                <span class="neo-badge">Django / DRF</span>
                                 <span class="neo-badge">Flask</span>
                                 <span class="neo-badge">React</span>
                                 <span class="neo-badge">Next.js</span>
@@ -750,8 +820,9 @@
                             </div>
                         </div>
                         <div>
-                            <h4 class="font-black uppercase tracking-[0.2em] text-xs mb-3">Databases</h4>
+                            <h4 class="font-black uppercase tracking-[0.2em] text-xs mb-3">Data Platforms &amp; Databases</h4>
                             <div class="flex flex-wrap gap-2">
+                                <span class="neo-badge">Databricks</span>
                                 <span class="neo-badge">PostgreSQL</span>
                                 <span class="neo-badge">MongoDB</span>
                                 <span class="neo-badge">Snowflake</span>
@@ -813,6 +884,14 @@
                     <ul class="space-y-3 font-mono text-sm">
                         <li class="flex items-center gap-3">
                             <i class="fas fa-star text-yellow-600"></i>
+                            Docker &amp; DevOps · Udemy (2025)
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-star text-yellow-600"></i>
+                            Go Programming Language · Udemy (2025)
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-star text-yellow-600"></i>
                             Python for Data Structures
                         </li>
                         <li class="flex items-center gap-3">
@@ -837,28 +916,31 @@
             <section class="neo-card accent-pane bg-white p-8 space-y-6">
                 <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                     <div>
-                        <p class="neo-section-title">Form UI</p>
+                        <p class="neo-section-title">Contact</p>
                         <h3 class="text-2xl font-black">Let’s build your next platform.</h3>
                     </div>
                     <p class="accent-pill bg-neo-blue/70">Response time &lt; 24 hrs</p>
                 </div>
 
-                <form class="grid gap-6 md:grid-cols-2 accent-form">
+                <form id="contact-form" class="grid gap-6 md:grid-cols-2 accent-form">
                     <div class="flex flex-col gap-2">
-                        <label class="font-bold uppercase text-xs tracking-[0.3em]">Name</label>
-                        <input type="text" placeholder="Your name" class="bg-neo-bg" />
+                        <label for="contact-name" class="font-bold uppercase text-xs tracking-[0.3em]">Name</label>
+                        <input id="contact-name" name="name" type="text" placeholder="Your name" class="bg-neo-bg"
+                            required />
                     </div>
                     <div class="flex flex-col gap-2">
-                        <label class="font-bold uppercase text-xs tracking-[0.3em]">Email</label>
-                        <input type="email" placeholder="you@example.com" class="bg-neo-bg" />
+                        <label for="contact-email" class="font-bold uppercase text-xs tracking-[0.3em]">Email</label>
+                        <input id="contact-email" name="email" type="email" placeholder="you@example.com"
+                            class="bg-neo-bg" required />
                     </div>
                     <div class="flex flex-col gap-2 md:col-span-2">
-                        <label class="font-bold uppercase text-xs tracking-[0.3em]">What do you need?</label>
-                        <textarea rows="4" placeholder="Share project scope, goals, or ideas…"
-                            class="bg-neo-bg"></textarea>
+                        <label for="contact-message" class="font-bold uppercase text-xs tracking-[0.3em]">What do you
+                            need?</label>
+                        <textarea id="contact-message" name="message" rows="4"
+                            placeholder="Share project scope, goals, or ideas…" class="bg-neo-bg" required></textarea>
                     </div>
                     <div class="md:col-span-2">
-                        <button type="button" class="accent-button bg-neo-green w-full md:w-auto">
+                        <button type="submit" class="accent-button bg-neo-green w-full md:w-auto">
                             Send a ping
                         </button>
                     </div>
@@ -868,7 +950,7 @@
         </main>
 
         <footer class="text-center font-mono text-sm opacity-70 pt-6 pb-10">
-            <p>Last updated · Nov 2025</p>
+            <p>Last updated · Nov 2026</p>
         </footer>
     </div>
 
@@ -878,11 +960,11 @@
 
     <!-- Floating Print Button -->
     <div class="fixed bottom-8 right-8 no-print z-50">
-        <button onclick="openPdfResume()"
+        <a href="alternative.html?print=1" target="_blank" rel="noopener"
             class="neo-button bg-neo-pink px-6 py-3 flex items-center gap-2 text-lg animate-pulse-neo">
             <i class="fas fa-file-pdf"></i>
             <span>Save as PDF</span>
-        </button>
+        </a>
     </div>
 
     <script>
@@ -890,7 +972,9 @@
         const cursorDot = document.querySelector('[data-cursor-dot]');
         const cursorOutline = document.querySelector('[data-cursor-outline]');
 
-        window.addEventListener('mousemove', function (e) {
+        const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+        if (hasFinePointer) window.addEventListener('mousemove', function (e) {
             const posX = e.clientX;
             const posY = e.clientY;
 
@@ -959,12 +1043,16 @@
             });
         }
 
-        // PDF friendly export using alternative layout
-        function openPdfResume() {
-            const targetUrl = 'alternative.html?print=1';
-            const pdfWindow = window.open(targetUrl, '_blank', 'noopener,noreferrer');
-
-
+        // Contact form: open the visitor's mail client with the message pre-filled
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const data = new FormData(contactForm);
+                const subject = `Hello from ${data.get('name')}`;
+                const body = `${data.get('message')}\n\n- ${data.get('name')} (${data.get('email')})`;
+                window.location.href = `mailto:manoj2rox@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            });
         }
     </script>
 </body>
