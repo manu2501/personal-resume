@@ -6,13 +6,13 @@ Personal resume website for Manoj Kumar Kothuru, Software Engineer III (Senior A
 
 ## Features
 
-- **Career pipeline:** each stage of my career runs like a data pipeline. Select a stage to jump to that role.
-- **Skills filter:** select a skill to highlight every place I've used it.
+- **Career map:** my career drawn as a metro map. Each skill is a coloured line and each job is a station. Select a line to see where I used that skill, or a station to jump to that job.
+- **Skills:** the same lines listed with the tools each one covers. Selecting a line highlights the matching work above.
 - **Save as PDF:** the page has its own print layout, so saving it as a PDF gives a clean two-page A4 resume.
 
 ## Usage
 
-`index.html` is the entire site: plain HTML, CSS and JavaScript, with no build step. Open it in a browser, or serve the folder locally:
+`index.html` is the entire site: plain HTML, CSS and JavaScript, with no build step or framework. The Overpass font is served from `fonts/` (SIL Open Font License, see `fonts/OFL.txt`). Open it in a browser, or serve the folder locally:
 
 ```sh
 uv run --no-project python -m http.server
