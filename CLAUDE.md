@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A personal resume website made of static, self-contained HTML files. There is no build step, package manager, linter, or test suite. All dependencies (Tailwind, Font Awesome, Google Fonts) load from CDNs, so previewing needs network access.
 
-To preview, open a file directly in a browser, or serve the folder (e.g. `python -m http.server`) and visit `/index.html`.
+To preview, open a file directly in a browser, or serve the folder (e.g. `uv run --no-project python -m http.server`; bare `python` isn't installed on this machine) and visit `/index.html`. GitHub Pages serves `main` at https://manu2501.github.io/personal-resume/.
 
 ## Files and how they relate
 
